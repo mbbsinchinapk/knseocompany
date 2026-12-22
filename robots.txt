@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mbbsinchinapk.github.io/knseocompany/sitemap.xml
